@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a10">
+  <meta name="description" content="Valami érkezik...">
+  <title>twentyfirst — valami érkezik..</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="scene">
+    <div class="fallback-landscape" aria-hidden="true">
+      <div class="cloud cloud-one"></div>
+      <div class="cloud cloud-two"></div>
+      <div class="mountain mountain-back"></div>
+      <div class="mountain mountain-front"></div>
+    </div>
+
+    <!-- Add your own storm/mountain video to assets/storm-mountains.mp4 -->
+    <video class="background-video" autoplay muted loop playsinline preload="metadata"
+           poster="assets/storm-poster.jpg" aria-hidden="true">
+      <source src="assets/storm-mountains.mp4" type="video/mp4">
+    </video>
+
+    <div class="shade" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="lightning" aria-hidden="true"></div>
+
+    <section class="content" aria-labelledby="headline">
+      <p class="eyebrow"><span class="eyebrow-line"></span> TWENTYFIRST <span class="eyebrow-line"></span></p>
+      <h1 id="headline">valami érkezik<span class="period">..</span></h1>
+      <p class="subline">A megfelelő pillanat közeledik.</p>
+
+      <div class="countdown" role="timer" aria-label="Visszaszámlálás december 8-ig">
+        <div class="time-unit"><span id="days" class="number">000</span><span class="unit">nap</span></div>
+        <span class="separator">:</span>
+        <div class="time-unit"><span id="hours" class="number">00</span><span class="unit">óra</span></div>
+        <span class="separator">:</span>
+        <div class="time-unit"><span id="minutes" class="number">00</span><span class="unit">perc</span></div>
+        <span class="separator">:</span>
+        <div class="time-unit"><span id="seconds" class="number">00</span><span class="unit">másodperc</span></div>
+      </div>
+      <p id="countdown-note" class="countdown-note">2026. december 8. · 23:30</p>
+    </section>
+
+    <div class="bottom-mark"><span></span> VALAMI KÜLÖNLEGES KÖZELEG <span></span></div>
+    <button class="sound-toggle" id="soundToggle" type="button" aria-label="Háttérzene be- vagy kikapcsolása" title="Hang be / ki">
+      <span class="sound-icon" aria-hidden="true">♫</span>
+      <span id="soundLabel">HANG KI</span>
+    </button>
+    <audio id="backgroundMusic" loop preload="none"></audio>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
